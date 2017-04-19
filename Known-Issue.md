@@ -1,0 +1,1 @@
+* Returning a non-zero from reading CGM status, even the session is not running.

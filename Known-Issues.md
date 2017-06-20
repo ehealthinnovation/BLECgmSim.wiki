@@ -3,3 +3,4 @@
 * CGM simulator should read the date/time from the phone upon connection
 * CGM session start time default should be a real date, (optionally use the date/time pulled from the phone?)
 * Sensor not connectable after being idle for ~1 min
+* Quality should be degrading from 100 to 0, and stay at 0 until session restart

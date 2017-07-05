@@ -6,5 +6,7 @@
 
 * CGM simulator should read the date/time from the phone upon connection
 * CGM session start time default should be a real date, (optionally use the date/time pulled from the phone?)
-* Sensor not connectable after being idle for ~1 min （Coded)
-* Quality should be degrading from 100 to 0, and stay at 0 until session restart (coded)
+* Sensor not connectable after being idle for ~1 min
+    * Extended fast advertising time to 10 min.
+* Quality should be degrading from 100 to 0, and stay at 0 until session restart
+    * The new simulation set the quality to be 100 at the beginning, the quality value decrease by 1 with every 6 measurement taken (simulating -1 in quality very hour, assuming a measurement is taken every 10 minutes)
